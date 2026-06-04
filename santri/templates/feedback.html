@@ -1,0 +1,35 @@
+{% extends 'base.html' %}
+
+{% block title %}
+Feedback
+{% endblock %}
+
+{% block page_title %}
+HSI Boarding School Purworejo
+{% endblock %}
+
+{% block subtitle %}
+Halaman Feedback
+{% endblock %}
+
+{% block content %}
+
+<section class="box">
+    <h3>Form Feedback</h3>
+
+    <form>
+        <p>
+            <label>Nama</label><br>
+            <input type="text" placeholder="Masukkan nama">
+        </p>
+
+        <p>
+            <label>Kritik & Saran</label><br>
+            <textarea rows="5" placeholder="Tulis kritik dan saran"></textarea>
+        </p>
+
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+{% endblock %}
